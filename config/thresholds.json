@@ -1,0 +1,18 @@
+{
+  "schema": "acq-thresholds/1",
+  "description": "配电房各测点逐窗波动强度告警阈值（单位与采集窗输入一致，非负；strength >= threshold 即告警，含等于边界）。",
+  "channels": [
+    {"point_id": 2001, "name": "配电室-1号进线-A相电流", "threshold": 0.05},
+    {"point_id": 2002, "name": "配电室-1号进线-B相电流", "threshold": 0.05},
+    {"point_id": 2003, "name": "配电室-1号进线-C相电流", "threshold": 0.05},
+    {"point_id": 2004, "name": "2号变压器低压侧-A相", "threshold": 0.20},
+    {"point_id": 2005, "name": "2号变压器低压侧-B相", "threshold": 0.20},
+    {"point_id": 2006, "name": "2号变压器低压侧-C相", "threshold": 0.20},
+    {"point_id": 2007, "name": "电容补偿柜-支路1", "threshold": 0.01},
+    {"point_id": 2008, "name": "电容补偿柜-支路2", "threshold": 0.01},
+    {"point_id": 2009, "name": "母联开关-电流", "threshold": 1.00},
+    {"point_id": 2010, "name": "UPS馈线-电流", "threshold": 0.002},
+    {"point_id": 2011, "name": "应急照明馈线-电流", "threshold": 0.0},
+    {"point_id": 2012, "name": "备用发电机并网-电流", "threshold": 5.00}
+  ]
+}

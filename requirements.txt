@@ -1,0 +1,5 @@
+# 配电房采集验收程序的 Python 侧仅使用标准库（ctypes / array / decimal / json /
+# argparse / subprocess / resource 等），无需 pip 安装任何第三方包。
+#
+# 原生计算由 C++17 源码经 `make` 编译为 build/libacq_kernel.so，
+# 构建依赖系统 g++ 与 make（Debian/Ubuntu: apt install g++ make）。

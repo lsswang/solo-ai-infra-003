@@ -1,0 +1,8 @@
+# 构建产物与运行报告（由 scripts/run_acceptance.sh 从空工程重新生成）
+/build/
+/reports/
+__pycache__/
+*.pyc
+*.pyo
+*.so
+.DS_Store
